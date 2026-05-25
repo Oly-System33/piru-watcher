@@ -1,0 +1,11 @@
+.env
+piru_storage.json
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
